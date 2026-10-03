@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-fb614ad5b1.szvepn.cn/sitemap.xml
